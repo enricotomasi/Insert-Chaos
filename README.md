@@ -53,9 +53,3 @@ Per provare il gioco, digita `raccattamonitor` sulla tastiera nel menu o durante
 - `src/config.ts` contiene velocità, quantità, durate e progressione tra i cicli. Modifica `START_LIVES` in `src/state.ts` per cambiare le vite iniziali. Le posizioni delle piattaforme, le corsie e i percorsi sono definite nei relativi moduli dei quadri.
 - `src/input.ts`, `src/ui.ts` e `src/audio.ts` gestiscono rispettivamente i controlli, l’interfaccia e gli effetti Web Audio originali. `src/art.ts` contiene gli sprite originali e il renderer pixel art a 320×240.
 - `src/assets.ts` importa dinamicamente i quadri. Durante il gioco precarica i moduli e le palette successive tramite il loader Phaser. Moduli, palette e texture vengono riutilizzati nei cicli successivi.
-
-## Distribuzione
-
-- **GitHub Pages**. Pubblica il contenuto di `dist/` su Pages. Vite usa `base: './'` per supportare le sottocartelle.
-- **itch.io**. Crea un progetto HTML5, comprimi il contenuto di `dist/` con `index.html` alla radice dello ZIP e caricalo come file giocabile nel browser.
-- **CrazyGames**. Carica lo stesso artefatto e verifica la sandbox del portale. Per integrare l’SDK ufficiale, caricalo nella variante destinata al portale prima del modulo dell’applicazione. `src/platform.ts` usa il vero `window.CrazyGames.SDK` quando presente e collega `loadingStart`, `loadingStop`, `gameplayStart` e `gameplayStop`. La build standalone usa un server statico e include tutti gli asset. Funziona senza SDK, backend, CDN o pubblicità. Consulta i [requisiti tecnici](https://docs.crazygames.com/requirements/technical/) e la [documentazione del modulo Game](https://docs.crazygames.com/sdk/game/).
