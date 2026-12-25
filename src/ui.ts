@@ -23,7 +23,8 @@ export class Interface {
   private secondary=el<HTMLButtonElement>('secondary');
   private touch=el('touch');
   private touchToggle=el<HTMLButtonElement>('touch-toggle');
-  private touchEnabled=read('touch')===null?defaultTouch():read('touch')==='on';
+  private readonly touchDevice=defaultTouch();
+  private touchEnabled=read('touch')!=='off';
 
   constructor(pause:()=>void, sound:(enable:boolean)=>void, clear:()=>void) {
     el('pause').onclick=pause;
@@ -37,6 +38,7 @@ export class Interface {
       const next=audio.getAttribute('aria-pressed')!=='true';
       sync(next);save('sound',next?'on':'off');
     };
+    this.touchToggle.hidden=!this.touchDevice;
     this.touchToggle.onclick=()=>{
       this.touchEnabled=!this.touchEnabled;
       save('touch',this.touchEnabled?'on':'off');clear();this.syncTouch();
@@ -45,7 +47,7 @@ export class Interface {
   }
 
   private syncTouch(){
-    this.touch.hidden=!this.touchEnabled || !this.panel.hidden;
+    this.touch.hidden=!this.touchDevice || !this.touchEnabled || !this.panel.hidden;
     this.touchToggle.textContent='TOUCH '+(this.touchEnabled?'ON':'OFF');
     this.touchToggle.setAttribute('aria-pressed',String(this.touchEnabled));
   }

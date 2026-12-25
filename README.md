@@ -20,13 +20,13 @@ Apri l’indirizzo indicato da Vite. La build si trova in `dist/`.
 
 | Comando | PC | Mobile |
 | --- | --- | --- |
-| Movimento, guida e mira | Frecce o WASD | Croce direzionale |
+| Movimento, guida e mira | Frecce o WASD | Joystick virtuale |
 | Salto, lancio e tiro | Spazio | A |
 | Pausa | P, Esc o pulsante Ⅱ | Pulsante Ⅱ |
-| Comandi virtuali | TOUCH | TOUCH |
+| Comandi virtuali | — | TOUCH |
 | Effetti sonori | SUONO | SUONO |
 
-La croce e A funzionano contemporaneamente. Il gioco usa il tipo di puntatore primario e gli indizi del browser per scegliere l’impostazione touch iniziale. Il pulsante TOUCH consente di cambiarla su qualsiasi dispositivo. **HOW TO PLAY** apre dal menu la guida ai comandi e ai dieci quadri. Durante la partita i suggerimenti appaiono per pochi secondi e i quadri si susseguono direttamente. **HELP** nella pausa riapre le istruzioni del quadro. La perdita del focus mette in pausa la partita.
+Trascina il joystick senza sollevare il pollice per cambiare direzione e usa A con un secondo dito. Rilascia il joystick o riportalo nella zona morta centrale per annullare la direzione. Nell’Attraversamento, entra in una direzione per saltare di una casella e torna al centro per ripetere lo stesso salto. Il mirino dei Dischi volanti accetta anche le diagonali. Sui dispositivi mobili puoi mostrare o nascondere i comandi con TOUCH. **HOW TO PLAY** apre dal menu la guida ai comandi e ai dieci quadri. Durante la partita i suggerimenti appaiono per pochi secondi e i quadri si susseguono direttamente. **HELP** nella pausa riapre le istruzioni del quadro. La perdita del focus mette in pausa la partita.
 
 Per provare il gioco, digita `raccattamonitor` sulla tastiera nel menu o durante la partita. Il simbolo ∞ indica le vite infinite. Le partite di prova hanno un punteggio ma non aggiornano il record locale.
 

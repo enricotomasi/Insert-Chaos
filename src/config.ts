@@ -20,11 +20,11 @@ export function difficulty(cycle: number) {
 }
 
 export const chapters = [
-  {name:'LABIRINTO', tag:'01 / IL RECUPERO', icon:'crt', tip:'Frecce / WASD / croce · Raccogli i CRT', help:'Usa le direzioni per muoverti. Raccogli i CRT ed evita i droni. Puoi anticipare le svolte.'},
+  {name:'LABIRINTO', tag:'01 / IL RECUPERO', icon:'crt', tip:'Frecce / WASD / joystick · Raccogli i CRT', help:'Usa le direzioni per muoverti. Raccogli i CRT ed evita i droni. Puoi anticipare le svolte.'},
   {name:'CODA', tag:'02 / EFFETTO COLLATERALE', icon:'tail', tip:'Completa la raccolta · Evita la coda rosa', help:'Raccogli i CRT rimasti. Evita i monitor della coda man mano che diventano rosa.'},
   {name:'MAGAZZINO', tag:'03 / USCITA DI SERVIZIO', icon:'crate', tip:'↑ ↓ Scale · Spazio / A Salta', help:'Usa ↑ e ↓ sulle scale. Premi azione per saltare le casse. Raggiungi l’uscita in alto.'},
   {name:'STRADA', tag:'04 / CORSA NOTTURNA', icon:'car', tip:'← → Sterza · Spazio / A quando appare SALTA ORA', help:'Sterza con ← e →. Premi Spazio o A quando appare SALTA ORA. I bordi rosa segnalano il vuoto.'},
-  {name:'ATTRAVERSAMENTO', tag:'05 / FINE DELLA CORSA', icon:'raft', tip:'Una pressione, un salto · Schiva le auto e usa le zattere', help:'Premi una direzione per saltare di una casella. Ripremi per il salto successivo. Schiva le auto e sali sulle zattere.'},
+  {name:'ATTRAVERSAMENTO', tag:'05 / FINE DELLA CORSA', icon:'raft', tip:'Una direzione, un salto · Schiva le auto e usa le zattere', help:'Premi una direzione per saltare di una casella. Col joystick, torna al centro prima di saltare ancora nello stesso verso. Schiva le auto e sali sulle zattere.'},
   {name:'PIRAMIDE', tag:'06 / IL SEGNALE', icon:'tile', tip:'↑ ← Sali · → ↓ Scendi · Accendi i gradoni', help:'↑ e ← salgono in diagonale. → e ↓ scendono. Accendi tutte le caselle evitando i droni.'},
   {name:'CITTÀ', tag:'07 / PIOVONO RICAMBI', icon:'chip', tip:'Prendi i chip verdi, poi tieni ↑ sulla facciata', help:'Raccogli i chip verdi e schiva i detriti rosa. Poi entra in una facciata e tieni ↑ fino al tetto.'},
   {name:'DUELLO SUI TETTI', tag:'08 / TIRO PARABOLICO', icon:'bolt', tip:'↑ ↓ Angolo · ← → Potenza · Spazio / A Lancia', help:'Regola il selettore dell’angolo con ↑ e ↓, la potenza con ← e →. Premi Spazio o A per lanciare. Gli errori costano una vita dopo 10 tiri nel primo ciclo, poi la soglia cala di uno per ciclo fino a uno.'},

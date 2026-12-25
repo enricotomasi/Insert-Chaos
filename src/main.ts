@@ -74,7 +74,7 @@ class Arcade extends Phaser.Scene {
     const chapter=chapters[this.state.stage];
     this.ui.show({view:'help',heading:paused?chapter.name:'HOW TO PLAY',kicker:paused?'HELP / '+chapter.tag:'GUIDA AL CABINATO',
       icon:paused?chapter.icon:undefined,guide:!paused,
-      text:paused?chapter.help:'Recupera i CRT in dieci quadri consecutivi. Vite e punti si conservano, anche quando il labirinto ricomincia a difficoltà maggiore.\nPC • Frecce o WASD, Spazio per agire, P o Esc per la pausa.\nMobile • Croce e A, anche insieme. Il tasto TOUCH attiva i comandi su schermo.',
+      text:paused?chapter.help:'Recupera i CRT in dieci quadri consecutivi. Vite e punti si conservano, anche quando il labirinto ricomincia a difficoltà maggiore.\nPC • Frecce o WASD, Spazio per agire, P o Esc per la pausa.\nMobile • Trascina il joystick e usa A anche con un altro dito. Nell’Attraversamento, torna al centro per saltare ancora nello stesso verso.',
       primary:['INDIETRO',()=>paused?this.pauseMenu():this.menu()]});
   }
 
@@ -160,6 +160,7 @@ class Arcade extends Phaser.Scene {
   }
 
   private openStage(chapter:Chapter) {
+    this.controls.allowDiagonals(this.state.stage===8);
     this.stage=chapter.create(this.context(chapter.art));
     this.protection=0;
     this.preloadAfter=.7;
