@@ -1,5 +1,7 @@
 # Insert Chaos v0.1
 
+**[▶ Gioca on line](https://enricotomasi.github.io/insertchaos/)**
+
 Insert Chaos è un arcade 2D originale per browser. Recupera i monitor CRT nel labirinto, trascinali fino al magazzino e insegui il loro segnale attraverso una corsa notturna, un fiume e i tetti della città. Dopo l’invasione ricominci dal labirinto con le vite e il punteggio accumulati e una difficoltà maggiore.
 
 ## Avvio locale
